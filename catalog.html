@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog | ShopEasy</title>
+
+    <link rel="stylesheet" href="styleweb.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🛒 ShopEasy</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="catalog.html" class="active">Catalog</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="catalog">
+
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>₹55,000</p>
+            <button class="btn" onclick="addToCart('Laptop',55000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300" alt="Smartphone">
+            <h3>Smartphone</h3>
+            <p>₹25,000</p>
+            <button class="btn" onclick="addToCart('Smartphone',25000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>₹2,000</p>
+            <button class="btn" onclick="addToCart('Headphones',2000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=300" alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p>₹4,500</p>
+            <button class="btn" onclick="addToCart('Smart Watch',4500)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300" alt="Shoes">
+            <h3>Shoes</h3>
+            <p>₹3,000</p>
+            <button class="btn" onclick="addToCart('Shoes',3000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300" alt="Backpack">
+            <h3>Backpack</h3>
+            <p>₹1,500</p>
+            <button class="btn" onclick="addToCart('Backpack',1500)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="scriptweb.js"></script>
+
+</body>
+</html>
